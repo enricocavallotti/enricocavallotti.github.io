@@ -59,9 +59,15 @@ permalink: /research/
 </div>
 
 <div class="paper">
-  <div class="paper-title">Scoring Goals, Spreading Hate: Drivers of Hate Crimes in Germany</div>
-  <div class="paper-meta">Joint with <a href="https://sites.google.com/view/francesco-barilari/home?authuser=0" target="_blank">F. Barilari</a> and <a href="https://matteopograxha.com" target="_blank">M. Pograxha</a></div>
+  <div class="paper-title">Sanctioning Criminal Firms</div>
+  <div class="paper-meta">Joint with <a href="https://jrenriquez.github.io/" target="_blank">J. R. Enríquez</a>, <a href="https://econ.columbia.edu/econpeople/laura-fabiola-hernandez-nunez/" target="_blank">L. Hernandez-Nunez</a>, and <a href="https://www.alainpineda.com/" target="_blank">A. Pineda</a></div>
 </div>
+
+<div class="paper">
+  <div class="paper-title">Male Emigration and Gender Discrimination in Remittance-Receiving Indian Households</div>
+  <div class="paper-meta">Joint with <a href="https://abhishekchakravarty.com/" target="_blank">A. Chakravarty</a>, <a href="https://sites.google.com/view/selimgulesci/home" target="_blank">S. Gulesci</a>, <a href="https://sites.google.com/site/chinmaytumbe/" target="_blank">C. Tumbe</a>, and <a href="https://sites.google.com/site/vandewallelore/home?authuser=0" target="_blank">L. Vandewalle</a></div>
+</div>
+
 
 ## Pre-PhD Work
 
