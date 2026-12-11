@@ -12,14 +12,41 @@ permalink: /research/
   .paper details { margin-top: 0rem; }
   .paper summary { cursor: pointer; color: #666; font-size: 0.85rem; }
   .paper details p { margin: 0.5rem 0 0; font-size: 0.85rem; color: #555; }
+
+  /* Link buttons (FEEM Working Paper, Paper, Report, ...) */
+  .paper-links { margin: 0.35rem 0 0.2rem; }
+  .paper a.paper-btn {
+    display: inline-block;
+    margin: 0 0.35rem 0.3rem 0;
+    padding: 0.15rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #2581c4;
+    background: #fff;
+    border: 1px solid #2581c4;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .paper a.paper-btn:hover,
+  .paper a.paper-btn:focus {
+    color: #fff;
+    background: #2581c4;
+    text-decoration: none;
+  }
+  .paper a.paper-btn i { margin-right: 0.35rem; }
 </style>
 
 ## Working Papers
 
 <div class="paper">
   <div class="paper-title">Green Collars at the Voting Booth: Material Interest and Environmentalist Voting</div>
-  <div class="paper-meta">Joint with <a href="https://sites.google.com/view/italocolantone" target="_blank">I. Colantone</a>, <a href="https://sites.google.com/site/pierostanig/home" target="_blank">P. Stanig</a>, and <a href="https://sites.google.com/view/francescovona/home" target="_blank">F. Vona</a> [<a href="https://www.feem.it/en/publications/green-collars-at-the-voting-booth-material-interest-and-environmental-voting/" target="_blank">FEEM Working Paper</a>]</div>
+  <div class="paper-meta">Joint with <a href="https://sites.google.com/view/italocolantone" target="_blank">I. Colantone</a>, <a href="https://sites.google.com/site/pierostanig/home" target="_blank">P. Stanig</a>, and <a href="https://sites.google.com/view/francescovona/home" target="_blank">F. Vona</a></div>
   <div class="paper-meta"><i>R&amp;R, Journal of Politics</i></div>
+  <div class="paper-links">
+    <a class="paper-btn" href="https://www.feem.it/en/publications/green-collars-at-the-voting-booth-material-interest-and-environmental-voting/" target="_blank"><i class="fa-solid fa-file-lines"></i>FEEM Working Paper</a>
+  </div>
   <details>
     <summary>Abstract</summary>
     <p>We study how occupation-related material interest affects environmental voting. Specifically, material interest hinges on the greenness vs. brownness of individual occupational profiles. That is, on the extent to which individuals are expected to benefit vs. lose in a greener economy. We employ individual-level data from 14 western European countries, over 2010-2019. To measure the greenness and brownness of occupational profiles, for each individual we compute predicted greenness and brownness scores based on the predicted probabilities to be employed in each possible occupation. These probabilities are combined with occupation-specific greenness and brownness scores. Individuals characterized by higher predicted brownness are less likely to vote for Green parties and for parties with a more environmentalist agenda, while the opposite holds for individuals characterized by higher predicted greenness. Voting preferences of brown profiles tend to converge towards those of greener profiles in regions that are better placed to gain from the green transition.</p>
@@ -74,5 +101,10 @@ permalink: /research/
 <div class="paper">
   <div class="paper-title">Concurrent Elections and Voting Behaviour: Evidence from an Italian Referendum</div>
   <div class="paper-meta">Joint with <a href="https://www.francescoarmillei.com/home" target="_blank">F. Armillei</a></div>
-  <div class="paper-meta">BAFFI CAREFIN Centre Research Paper No. 2021-164 (2021) [<a href="https://ideas.repec.org/p/baf/cbafwp/cbafwp21164.html" target="_blank">Paper</a>] [<a href="https://www.tortuga-econ.it/wp-content/uploads/2021/01/Laccorpamento-di-referendum-e-altre-elezioni-unanalisi-quantitativa-Tortuga.pdf" target="_blank">Report</a>] [<a href="https://www.youtrend.it/2020/10/23/le-regionali-hanno-davvero-influenzato-il-referendum/" target="_blank">On Media</a>]</div>
+  <div class="paper-meta">BAFFI CAREFIN Centre Research Paper No. 2021-164 (2021)</div>
+  <div class="paper-links">
+    <a class="paper-btn" href="https://ideas.repec.org/p/baf/cbafwp/cbafwp21164.html" target="_blank"><i class="fa-solid fa-file-lines"></i>Paper</a>
+    <a class="paper-btn" href="https://www.tortuga-econ.it/wp-content/uploads/2021/01/Laccorpamento-di-referendum-e-altre-elezioni-unanalisi-quantitativa-Tortuga.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Report</a>
+    <a class="paper-btn" href="https://www.youtrend.it/2020/10/23/le-regionali-hanno-davvero-influenzato-il-referendum/" target="_blank"><i class="fa-solid fa-newspaper"></i>On Media</a>
+  </div>
 </div>
