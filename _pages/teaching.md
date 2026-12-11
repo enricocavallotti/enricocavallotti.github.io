@@ -5,29 +5,34 @@ permalink: /teaching/
 author_profile: true
 ---
 <style>
-  .teach-role { margin: -0.2rem 0 0.6rem; font-size: 0.85rem; font-style: italic; color: #666; }
-  .teach-list { margin: 0 0 1.8rem; font-size: 0.9rem; line-height: 1.5; }
-  .course {
+  /* Course lines: course on the left, academic years on the right */
+  .teach-list { margin: 0 0 1em; font-size: 0.85rem; line-height: 1.5; }
+  .teach-row {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    gap: 0.1rem 1rem;
-    padding: 0.5rem 0;
-    border-bottom: 1px solid #eee;
+    column-gap: 1rem;
+    padding: 0.15rem 0;
   }
-  .course:last-child { border-bottom: none; }
-  .course-title { font-weight: 600; }
-  .course-note { color: #666; }
-  .course-years { color: #666; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .teach-course { position: relative; padding-left: 1rem; }
+  .teach-course::before {
+    content: "•";
+    position: absolute;
+    left: 0.15rem;
+    color: #b0b4b8;
+  }
+  .teach-years { margin-left: auto; color: #888; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+  /* Little grey box for the course level */
   .course-level {
     display: inline-block;
     margin-left: 0.15rem;
-    padding: 0 0.45rem;
-    font-size: 0.7rem;
-    font-weight: 600;
+    padding: 0 0.4rem;
+    font-size: 0.68rem;
+    font-weight: 400;
     line-height: 1.6;
-    color: #666;
+    color: #777;
     background: #f2f3f3;
     border-radius: 3px;
     vertical-align: 0.1em;
@@ -37,9 +42,9 @@ author_profile: true
   .archive a.paper-btn {
     display: inline-block;
     margin: 0 0 0 0.15rem;
-    padding: 0 0.55rem;
-    font-size: 0.7rem;
-    font-weight: 600;
+    padding: 0 0.5rem;
+    font-size: 0.68rem;
+    font-weight: 500;
     font-style: normal;
     line-height: 1.6;
     vertical-align: 0.1em;
@@ -59,61 +64,34 @@ author_profile: true
   .archive a.paper-btn i { margin-right: 0.3rem; }
 </style>
 
-## European University Institute
 
-<div class="teach-role">Part-Time Assistant Professor</div>
+### As a _Part-Time Assistant Professor_ at European University Institute:
 <div class="teach-list">
-  <div class="course">
-    <div><span class="course-title">Economics of Violence and Crime</span> <span class="course-level">PhD</span> <a class="paper-btn" href="/files/ECO_AD_VIOCRIME_syllabus_final.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Syllabus</a></div>
-    <div class="course-years">2026/27</div>
-  </div>
+  <div class="teach-row"><span class="teach-course">Economics of Violence and Crime <span class="course-level">PhD</span> <a class="paper-btn" href="/files/ECO_AD_VIOCRIME_syllabus_final.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Syllabus</a></span><span class="teach-years">2026/27</span></div>
 </div>
 
-## Trinity College Dublin
+---
 
-<div class="teach-role">Teaching Assistant</div>
+### As a _Teaching Assistant_ at Trinity College Dublin:
 <div class="teach-list">
-  <div class="course">
-    <div><span class="course-title">Quantitative Methods for Economics II</span> <span class="course-level">Master</span></div>
-    <div class="course-years">2022/23, 2023/24</div>
-  </div>
-  <div class="course">
-    <div><span class="course-title">Intermediate Economics (Macroeconomics)</span> <span class="course-level">Undergraduate</span></div>
-    <div class="course-years">2022/23</div>
-  </div>
-  <div class="course">
-    <div><span class="course-title">Intermediate Economics (Microeconomics)</span> <span class="course-level">Undergraduate</span></div>
-    <div class="course-years">2021/22, 2023/24</div>
-  </div>
-  <div class="course">
-    <div><span class="course-title">Mathematics and Statistics</span> <span class="course-level">Undergraduate</span></div>
-    <div class="course-years">2021/22</div>
-  </div>
+  <div class="teach-row"><span class="teach-course">Quantitative Methods for Economics II <span class="course-level">Master</span></span><span class="teach-years">2022/23, 2023/24</span></div>
+  <div class="teach-row"><span class="teach-course">Intermediate Economics (Macroeconomics) <span class="course-level">Undergraduate</span></span><span class="teach-years">2022/23</span></div>
+  <div class="teach-row"><span class="teach-course">Intermediate Economics (Microeconomics) <span class="course-level">Undergraduate</span></span><span class="teach-years">2021/22, 2023/24</span></div>
+  <div class="teach-row"><span class="teach-course">Mathematics and Statistics <span class="course-level">Undergraduate</span></span><span class="teach-years">2021/22</span></div>
 </div>
 
-## Bocconi University
+---
 
-<div class="teach-role">Teaching Assistant</div>
+### As a _Teaching Assistant_ at Bocconi University:
 <div class="teach-list">
-  <div class="course">
-    <div><span class="course-title">European Economic Policy</span> <span class="course-level">Undergraduate</span></div>
-    <div class="course-years">2020/21</div>
-  </div>
-  <div class="course">
-    <div><span class="course-title">Economics of European Integration</span> <span class="course-level">Master</span></div>
-    <div class="course-years">2020/21</div>
-  </div>
-  <div class="course">
-    <div><span class="course-title">International Economics and Finance</span> <span class="course-level">Undergraduate</span></div>
-    <div class="course-years">2019/20</div>
-  </div>
+  <div class="teach-row"><span class="teach-course">European Economic Policy <span class="course-level">Undergraduate</span></span><span class="teach-years">2020/21</span></div>
+  <div class="teach-row"><span class="teach-course">Economics of European Integration <span class="course-level">Master</span></span><span class="teach-years">2020/21</span></div>
+  <div class="teach-row"><span class="teach-course">International Economics and Finance <span class="course-level">Undergraduate</span></span><span class="teach-years">2019/20</span></div>
 </div>
 
-## Supervision
+---
 
+### Supervision:
 <div class="teach-list">
-  <div class="course">
-    <div><span class="course-title">Elsa Renault</span> <span class="course-note">– Curricular Internship, EUI</span></div>
-    <div class="course-years">Spring 2026</div>
-  </div>
+  <div class="teach-row"><span class="teach-course">Elsa Renault – Curricular Internship (EUI)</span><span class="teach-years">Spring 2026</span></div>
 </div>
